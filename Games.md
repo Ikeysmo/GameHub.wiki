@@ -1,1 +1,20 @@
-This will be for all of the games and what to do
+# Games
+
+## TicTacToe
+### a
+## ConnectFour
+### a
+## Hangman
+### a
+## Snake
+### a
+## Pong
+### a
+## Trivia Game
+### a
+## Word Whomp
+### a
+## Brick Breaker
+### a
+## BattleShip
+### a
